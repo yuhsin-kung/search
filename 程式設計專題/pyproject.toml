@@ -1,0 +1,15 @@
+[project]
+name = "chengshi-sheji-zhuanti"
+version = "0.1.0"
+description = "影劇與動漫作品搜尋、介紹生成、YouTube 劇情精華整理工具。"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.12.0",
+    "google-genai>=1.0.0",
+    "requests>=2.31.0",
+]
+
+[tool.unittest]
+start-directory = "tests"
+pattern = "test*.py"
